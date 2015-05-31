@@ -2,7 +2,8 @@
 I had been annoyed for a while at the lack of tools in [Star Wars: The Old Republic](www.swtor.com) to allow people to optimize their dps (at least summy dps for now). As such, I decided somewhere near the May 20th 2015 to start writing a dps simulator for this game. 
 
 ##Goals
-The Goals of the Simulator Project are threefold:
+The Goals of the Simulator Project are threefold
+
 1. Reproduce parses uploaded to parsely.io (the damage portion and the dps with some manual delays added). Using those parses and actual simulations to obtain expected DPS along with some other metric (standard deviation and so forth).
 2. Estimate DPS based on a parse with certain gear changes (Used to find optimal gearing)
 3. Use Manually generated rotations to completely predict dps
