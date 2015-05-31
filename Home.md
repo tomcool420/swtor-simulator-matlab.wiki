@@ -1,5 +1,5 @@
 #SWTOR DPS Simulator
-I had been annoyed for a while at the lack of tools in swtor to allow people to optimize their dps (at least summy dps for now). As such, I decided somewhere near the May 20th 2015 to start writing a dps simulator for this game. 
+I had been annoyed for a while at the lack of tools in [Star Wars: The Old Republic](www.swtor.com) to allow people to optimize their dps (at least summy dps for now). As such, I decided somewhere near the May 20th 2015 to start writing a dps simulator for this game. 
 
 ##Goals
 The Goals of the Simulator Project are threefold:
