@@ -39,7 +39,7 @@ This would download the rotation and save it into the rotation variable
 Under the +Rot folder you will find a bunch of functions that will take the saved variable as input.
 This is still very much a WIP but they can be called as such 
 ```MATLAB
-[r,dps,apm,times,mx,mn]=TacticsRotation(rotation,loops,pub,stats,delay)
+[r,dps,apm,times,mx,mn]=Rot.TacticsRotation(rotation,loops,pub,stats,delay)
 ```
 loops would be the number of iterations you want to run the simulation for (~1/s). The other arguments are really for future use
 - r structure representing an average parse
