@@ -90,3 +90,5 @@ Now that we have everything setup, it's time to run the code:
 * me represents the means for each ([1 n] array)
 * v is the value of the independent variable ('alacrity_rating' in our case) at each data point. 
 
+**PLOTING THE OUTPUT**
+The results can easily be displayed using the matlab built in functions such as plot and error bar
